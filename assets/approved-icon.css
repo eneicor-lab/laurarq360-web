@@ -1,0 +1,8 @@
+
+/* The approved WebP has opaque corner pixels. Clip them at display size. */
+.session-brand img, .auth-card img.approved-brand-icon, .session-menu img.approved-brand-icon {
+ object-fit:contain;
+ aspect-ratio:1;
+ flex:none;
+ clip-path:inset(1% round 19%);
+}
